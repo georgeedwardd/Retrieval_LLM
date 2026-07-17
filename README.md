@@ -114,9 +114,9 @@ Retrieval_LLM/
 
 The `notebooks/` folder contains the exploratory work used to build out the pipeline before it was consolidated into `rag.py`:
 
-- `01_system_prompts.ipynb` — drafting and testing the system prompt used to constrain the LLM's answers
-- `02_embeddings.ipynb` — chunking the PDFs in `data/` and generating embeddings with `bge-m3` to build the FAISS index
-- `03_rag_loop.ipynb` — prototyping the retrieval + generation loop with `qwen2.5:1.5b`
+- `01_system_prompts.ipynb` - drafting and testing the system prompt used to constrain the LLM's answers
+- `02_embeddings.ipynb` - chunking the PDFs in `data/` and generating embeddings with `bge-m3` to build the FAISS index
+- `03_rag_loop.ipynb` - prototyping the retrieval + generation loop with `qwen2.5:1.5b`
 
 These aren't required to run the assistant, but they're useful if you want to see how the vector database was built or tweak the chunking/prompting logic.
 
@@ -145,5 +145,5 @@ To add your own documents:
 
 ## Troubleshooting
 
-- **`ConnectionError` / model not found** — make sure Ollama is running (`ollama serve`) and that both `bge-m3` and `qwen2.5:1.5b` were pulled successfully (`ollama list`).
-- **Slow responses** — `qwen2.5:1.5b` is a small model chosen for speed on modest hardware; for better answer quality (at the cost of speed/RAM), swap in a larger Ollama model and update the `model` argument in `rag.py`.
+- **`ConnectionError` / model not found** - make sure Ollama is running (`ollama serve`) and that both `bge-m3` and `qwen2.5:1.5b` were pulled successfully (`ollama list`).
+- **Slow responses** - `qwen2.5:1.5b` is a small model chosen for speed on modest hardware; for better answer quality (at the cost of speed/RAM), swap in a larger Ollama model and update the `model` argument in `rag.py`.
