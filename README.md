@@ -147,16 +147,3 @@ To add your own documents:
 
 - **`ConnectionError` / model not found** - make sure Ollama is running (`ollama serve`) and that both `bge-m3` and `qwen2.5:1.5b` were pulled successfully (`ollama list`).
 - **Slow responses** - `qwen2.5:1.5b` is a small model chosen for speed on modest hardware; for better answer quality (at the cost of speed/RAM), swap in a larger Ollama model and update the `model` argument in `rag.py`.
-
-## Data Sources
-
-This project uses a small corpus of publicly available financial and regulatory documents:
-
-- South African Reserve Bank (SARB) — *A Safer Financial Sector to Serve South Africa Better*
-- South African National Treasury — *Financial Position of Public Entities*
-- South African National Treasury — *Fiscal Policy* (budget review / policy document)
-- Microsoft Corporation — *Annual Report 2025* (Form 10-K)
-- Basel Committee on Banking Supervision — *Principles for Effective Risk Data Aggregation and Risk Reporting*
-- Basel Committee on Banking Supervision — *Principles for Operational Resilience*
-
-All documents are publicly published reports/filings used here for demonstration and educational purposes only. No proprietary or confidential data is included.
